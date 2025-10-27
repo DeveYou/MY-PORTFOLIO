@@ -42,25 +42,19 @@ export const Skills = () => {
           {skills.map((skill, index) => (
             <motion.div
               key={skill.name}
-              initial={{ opacity: 0, y: 50 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }}
-              whileHover={{ scale: 1.05, rotateY: 5 }}
+              transition={{ delay: Math.min(index * 0.05, 0.3) }}
               className="relative group"
             >
               <div className="bg-card p-8 rounded-2xl border border-border card-hover h-full">
                 <div className="relative mb-4">
-                  <motion.div
-                    whileHover={{ rotate: 360 }}
-                    transition={{ duration: 0.6 }}
+                  <div
                     className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${skill.color} p-4 shadow-lg`}
                   >
                     <skill.icon className="w-full h-full text-white" />
-                  </motion.div>
-                  <motion.div
-                    className={`absolute inset-0 rounded-2xl bg-gradient-to-br ${skill.color} opacity-0 group-hover:opacity-20 blur-xl transition-opacity`}
-                  />
+                  </div>
                 </div>
                 <h3 className="text-lg font-semibold">{skill.name}</h3>
               </div>

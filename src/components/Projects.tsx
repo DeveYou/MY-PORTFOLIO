@@ -9,7 +9,7 @@ const projects = [
     id: '1',
     title: 'E-Commerce Platform',
     description: 'A full-stack e-commerce platform with payment integration',
-    image: 'https://images.unsplash.com/photo-1557821552-17105176677c?w=800&h=600&fit=crop',
+    image: '/placeholder.svg',
     tech: ['React', 'Node.js', 'MongoDB', 'Stripe'],
     demoUrl: 'https://example.com',
     githubUrl: 'https://github.com',
@@ -18,7 +18,7 @@ const projects = [
     id: '2',
     title: 'AI Chat Application',
     description: 'Real-time chat application with AI-powered responses',
-    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop',
+    image: '/placeholder.svg',
     tech: ['Next.js', 'OpenAI', 'PostgreSQL', 'WebSocket'],
     demoUrl: 'https://example.com',
     githubUrl: 'https://github.com',
@@ -27,7 +27,7 @@ const projects = [
     id: '3',
     title: 'Task Management System',
     description: 'Collaborative task management with real-time updates',
-    image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=800&h=600&fit=crop',
+    image: '/placeholder.svg',
     tech: ['Vue.js', 'Firebase', 'Tailwind CSS'],
     demoUrl: 'https://example.com',
     githubUrl: 'https://github.com',
@@ -36,7 +36,7 @@ const projects = [
     id: '4',
     title: 'Analytics Dashboard',
     description: 'Data visualization dashboard with interactive charts',
-    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop',
+    image: '/placeholder.svg',
     tech: ['React', 'D3.js', 'Express', 'MySQL'],
     demoUrl: 'https://example.com',
     githubUrl: 'https://github.com',
@@ -64,19 +64,20 @@ export const Projects = () => {
           {projects.map((project, index) => (
             <motion.div
               key={project.id}
-              initial={{ opacity: 0, y: 50 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }}
+              transition={{ delay: Math.min(index * 0.05, 0.3) }}
               className="group relative bg-card rounded-2xl overflow-hidden border border-border card-hover"
             >
               <div className="relative h-64 overflow-hidden">
-                <motion.img
-                  whileHover={{ scale: 1.1 }}
-                  transition={{ duration: 0.4 }}
+                <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-cover"
+                  loading="lazy"
+                  width={800}
+                  height={600}
+                  className="w-full h-full object-cover transition-transform duration-300 hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
               </div>

@@ -1,5 +1,4 @@
 import { motion } from 'framer-motion';
-import { TypeAnimation } from 'react-type-animation';
 import { Github, Linkedin, Mail, ExternalLink } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useTranslation } from 'react-i18next';
@@ -33,29 +32,16 @@ export const Hero = () => {
                     '0 0 20px rgba(59, 130, 246, 0.3)',
                   ],
                 }}
-                transition={{ duration: 3, repeat: Infinity }}
+                transition={{ duration: 3, repeat: 0 }}
                 className="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-primary/20"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop"
+                  src="/placeholder.svg"
                   alt="Profile"
+                  loading="lazy"
+                  width={400}
+                  height={400}
                   className="w-full h-full object-cover"
-                />
-              </motion.div>
-              <motion.div
-                initial={{ scale: 0 }}
-                animate={{ scale: 1 }}
-                transition={{ delay: 0.5, type: 'spring' }}
-                className="absolute -bottom-4 left-1/2 -translate-x-1/2 bg-card px-6 py-3 rounded-full shadow-lg border border-border"
-              >
-                <TypeAnimation
-                  sequence={[
-                    t('hero.status'),
-                  ]}
-                  wrapper="span"
-                  speed={50}
-                  className="text-sm md:text-base font-medium gradient-text whitespace-nowrap"
-                  repeat={Infinity}
                 />
               </motion.div>
             </div>
@@ -85,6 +71,16 @@ export const Hero = () => {
               >
                 <span className="gradient-text">{t('hero.name')}</span>
               </motion.h1>
+              <motion.div
+                  initial={{ scale: 0 }}
+                  animate={{ scale: 1 }}
+                  transition={{ delay: 0.5, type: 'spring' }}
+                  className="bg-card w-fit px-6 py-3 rounded-full shadow-lg border border-border"
+              >
+                <span className="text-sm md:text-base font-medium gradient-text whitespace-nowrap">
+                  {t('hero.status')}
+                </span>
+              </motion.div>
             </div>
 
             <motion.p

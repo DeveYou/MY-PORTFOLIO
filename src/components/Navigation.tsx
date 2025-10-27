@@ -6,7 +6,7 @@ import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const languages = [
-  { code: 'en', flag: '🇬🇧', name: 'English' },
+  { code: 'en', flag: '🇺🇸', name: 'English' },
   { code: 'fr', flag: '🇫🇷', name: 'Français' },
   { code: 'ar', flag: '🇦🇪', name: 'العربية' },
 ];
