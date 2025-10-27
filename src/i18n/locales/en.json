@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "status": "Full-Stack Developer | Software Engineer",
+    "description": "Passionate software engineer with expertise in building modern, scalable web applications. I transform ideas into elegant digital solutions that make a difference.",
+    "cta": "View My Work",
+    "ctaSecondary": "Get In Touch",
+    "name" : "Youssef Ennaoui"
+  },
+  "about": {
+    "title": "About Me",
+    "description": "I'm a dedicated software engineer with a passion for creating innovative solutions. With experience in full-stack development, I bring ideas to life through clean code and thoughtful design.",
+    "passion": "My passion lies in solving complex problems and building applications that enhance user experiences. I'm constantly learning and exploring new technologies to stay at the forefront of the industry."
+  },
+  "skills": {
+    "title": "Technical Skills",
+    "subtitle": "Technologies I work with"
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "Some of my recent work",
+    "viewDetails": "View Details",
+    "viewProject": "View Project",
+    "technologies": "Technologies",
+    "description": "Description",
+    "demo": "Live Demo",
+    "downloadReport": "Download Report"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's build something together",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent successfully!",
+    "error": "Failed to send message. Please try again."
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "builtWith": "Built with passion using React & Tailwind CSS"
+  }
+}

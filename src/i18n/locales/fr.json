@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Bonjour, je suis",
+    "status": "Développeur Full-Stack | Ingénieur Logiciel",
+    "description": "Ingénieur logiciel passionné avec une expertise dans la création d'applications web modernes et évolutives. Je transforme les idées en solutions numériques élégantes qui font la différence.",
+    "cta": "Voir Mon Travail",
+    "ctaSecondary": "Me Contacter",
+    "name" : "ENNAOUI Youssef"
+  },
+  "about": {
+    "title": "À Propos",
+    "description": "Je suis un ingénieur logiciel dévoué avec une passion pour créer des solutions innovantes. Avec une expérience en développement full-stack, je donne vie aux idées grâce à du code propre et un design réfléchi.",
+    "passion": "Ma passion réside dans la résolution de problèmes complexes et la création d'applications qui améliorent l'expérience utilisateur. J'apprends constamment et explore de nouvelles technologies pour rester à la pointe de l'industrie."
+  },
+  "skills": {
+    "title": "Compétences Techniques",
+    "subtitle": "Technologies que j'utilise"
+  },
+  "projects": {
+    "title": "Projets Phares",
+    "subtitle": "Quelques-uns de mes travaux récents",
+    "viewDetails": "Voir Détails",
+    "viewProject": "Voir le Projet",
+    "technologies": "Technologies",
+    "description": "Description",
+    "demo": "Démo en Direct",
+    "downloadReport": "Télécharger le Rapport"
+  },
+  "contact": {
+    "title": "Contactez-moi",
+    "subtitle": "Construisons quelque chose ensemble",
+    "name": "Nom",
+    "email": "Email",
+    "message": "Message",
+    "send": "Envoyer",
+    "sending": "Envoi...",
+    "success": "Message envoyé avec succès!",
+    "error": "Échec de l'envoi. Veuillez réessayer."
+  },
+  "footer": {
+    "rights": "Tous droits réservés",
+    "builtWith": "Conçu avec passion avec React & Tailwind CSS"
+  }
+}
